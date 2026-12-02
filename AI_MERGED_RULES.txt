@@ -2,9 +2,11 @@ DOMAIN-SUFFIX,agentclientprotocol.com,PROXY
 DOMAIN-SUFFIX,ai.azure.com,PROXY
 DOMAIN-SUFFIX,ai.com,PROXY
 DOMAIN-SUFFIX,ai.google.dev,PROXY
+DOMAIN-SUFFIX,ai.meta.com,PROXY
 DOMAIN-SUFFIX,ai.studio,PROXY
 DOMAIN-SUFFIX,aicode.googleapis.com,PROXY
 DOMAIN-SUFFIX,aida.googleapis.com,PROXY
+DOMAIN-SUFFIX,aidemos.meta.com,PROXY
 DOMAIN-SUFFIX,aiqicha.baidu.com,PROXY
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,aistudio.google.com,PROXY
@@ -186,6 +188,7 @@ DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,langchain.com,PROXY
 DOMAIN-SUFFIX,launchdarkly.com,PROXY
 DOMAIN-SUFFIX,liveperson.net,PROXY
+DOMAIN-SUFFIX,llama.com,PROXY
 DOMAIN-SUFFIX,lmstudio.ai,PROXY
 DOMAIN-SUFFIX,location.microsoft.com,PROXY
 DOMAIN-SUFFIX,lovart.ai,PROXY
@@ -265,6 +268,7 @@ DOMAIN-SUFFIX,trae.ai,PROXY
 DOMAIN-SUFFIX,tripo3d.ai,PROXY
 DOMAIN-SUFFIX,turn.livekit.cloud,PROXY
 DOMAIN-SUFFIX,typesafe.ai,PROXY
+DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,windsurf.build,PROXY
 DOMAIN-SUFFIX,windsurf.com,PROXY
 DOMAIN-SUFFIX,www.bing.com,PROXY
