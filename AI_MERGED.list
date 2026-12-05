@@ -136,6 +136,8 @@ full:http-intake.logs.us5.datadoghq.com
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
 full:o1158394.ingest.us.sentry.io
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:openai.qualtrics.com
@@ -234,6 +236,7 @@ openaiapi-site.azureedge.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaimerge.com
 openart.ai
 openclaw.ai
 opencode.ai
@@ -252,6 +255,7 @@ qoder.com
 r.bing.com
 regexp:^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
 robinfrontend-pa.googleapis.com
+searchgpt.com
 segment.io
 self.events.data.microsoft.com
 sentry.io
