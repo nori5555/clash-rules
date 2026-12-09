@@ -252,6 +252,8 @@ pplx.ai
 proactivebackend-pa.googleapis.com
 production-openaicom-storage.azureedge.net
 qoder.com
+qwen.ai
+qwenlm.ai
 r.bing.com
 regexp:^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
 robinfrontend-pa.googleapis.com

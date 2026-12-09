@@ -249,6 +249,8 @@ DOMAIN-SUFFIX,pplx.ai,PROXY
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net,PROXY
 DOMAIN-SUFFIX,qoder.com,PROXY
+DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,r.bing.com,PROXY
 DOMAIN-SUFFIX,regexp:^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$,PROXY
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,PROXY
