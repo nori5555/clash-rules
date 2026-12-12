@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,anthropic.com,PROXY
 DOMAIN-SUFFIX,anthropic.team,PROXY
 DOMAIN-SUFFIX,antigravity-unleash.goog,PROXY
 DOMAIN-SUFFIX,antigravity.google,PROXY
+DOMAIN-SUFFIX,antigravity.google.com,PROXY
 DOMAIN-SUFFIX,antspace.dev,PROXY
 DOMAIN-SUFFIX,anythingllm.com,PROXY
 DOMAIN-SUFFIX,api.githubcopilot.com,PROXY
@@ -111,10 +112,15 @@ DOMAIN-SUFFIX,featuregates.org,PROXY
 DOMAIN-SUFFIX,flow.google,PROXY
 DOMAIN-SUFFIX,flow.google.com,PROXY
 DOMAIN-SUFFIX,full:ai.google.dev,PROXY
+DOMAIN-SUFFIX,full:aicode.clients.google.com,PROXY
+DOMAIN-SUFFIX,full:aicode.clients6.google.com,PROXY
+DOMAIN-SUFFIX,full:alkalicore-pa.clients.google.com,PROXY
 DOMAIN-SUFFIX,full:alkalicore-pa.clients6.google.com,PROXY
+DOMAIN-SUFFIX,full:alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN-SUFFIX,full:alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN-SUFFIX,full:antigravity-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,full:antigravity.googleapis.com,PROXY
+DOMAIN-SUFFIX,full:antigravity.static.usercontent.goog,PROXY
 DOMAIN-SUFFIX,full:appsgenaiserver-pa.clients.google.com,PROXY
 DOMAIN-SUFFIX,full:appsgenaiserver-pa.clients6.google.com,PROXY
 DOMAIN-SUFFIX,full:appsgenaiserver-pa.googleapis.com,PROXY
@@ -148,6 +154,7 @@ DOMAIN-SUFFIX,full:pplx-res.cloudinary.com,PROXY
 DOMAIN-SUFFIX,full:production-copilot-host-westus.webpubsub.azure.com,PROXY
 DOMAIN-SUFFIX,full:production-openaicom-storage.azureedge.net,PROXY
 DOMAIN-SUFFIX,full:servd-anthropic-website.b-cdn.net,PROXY
+DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com,PROXY
 DOMAIN-SUFFIX,gateway.bingviz.microsoft.net,PROXY
@@ -250,6 +257,7 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,PROXY
 DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net,PROXY
 DOMAIN-SUFFIX,qoder.com,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwen.com,PROXY
 DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,r.bing.com,PROXY
 DOMAIN-SUFFIX,regexp:^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$,PROXY
