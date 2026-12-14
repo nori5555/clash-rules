@@ -156,6 +156,7 @@ DOMAIN-SUFFIX,full:production-openaicom-storage.azureedge.net,PROXY
 DOMAIN-SUFFIX,full:servd-anthropic-website.b-cdn.net,PROXY
 DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
+DOMAIN-SUFFIX,g.ai,PROXY
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com,PROXY
 DOMAIN-SUFFIX,gateway.bingviz.microsoft.net,PROXY
 DOMAIN-SUFFIX,gateway.bingviz.microsoftapp.net,PROXY
