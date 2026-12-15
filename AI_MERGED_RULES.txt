@@ -283,6 +283,7 @@ DOMAIN-SUFFIX,trae.ai,PROXY
 DOMAIN-SUFFIX,tripo3d.ai,PROXY
 DOMAIN-SUFFIX,turn.livekit.cloud,PROXY
 DOMAIN-SUFFIX,typesafe.ai,PROXY
+DOMAIN-SUFFIX,undetectable.ai,PROXY
 DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,windsurf.build,PROXY
 DOMAIN-SUFFIX,windsurf.com,PROXY
