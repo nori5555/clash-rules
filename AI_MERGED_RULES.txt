@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,assets.msn.com,PROXY
 DOMAIN-SUFFIX,auth0.com,PROXY
 DOMAIN-SUFFIX,bard.google.com,PROXY
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io,PROXY
+DOMAIN-SUFFIX,bolt.new,PROXY
 DOMAIN-SUFFIX,browser-intake-datadoghq.com,PROXY
 DOMAIN-SUFFIX,cdn.usefathom.com,PROXY
 DOMAIN-SUFFIX,cerebras.ai,PROXY
@@ -201,6 +202,9 @@ DOMAIN-SUFFIX,liveperson.net,PROXY
 DOMAIN-SUFFIX,llama.com,PROXY
 DOMAIN-SUFFIX,lmstudio.ai,PROXY
 DOMAIN-SUFFIX,location.microsoft.com,PROXY
+DOMAIN-SUFFIX,lovable.app,PROXY
+DOMAIN-SUFFIX,lovable.dev,PROXY
+DOMAIN-SUFFIX,lovableproject.com,PROXY
 DOMAIN-SUFFIX,lovart.ai,PROXY
 DOMAIN-SUFFIX,lpsnmedia.net,PROXY
 DOMAIN-SUFFIX,magnific.com,PROXY
@@ -275,6 +279,8 @@ DOMAIN-SUFFIX,spicywriter.com,PROXY
 DOMAIN-SUFFIX,static.cloudflareinsights.com,PROXY
 DOMAIN-SUFFIX,stitch.withgoogle.com,PROXY
 DOMAIN-SUFFIX,stripe.com,PROXY
+DOMAIN-SUFFIX,suno.ai,PROXY
+DOMAIN-SUFFIX,suno.com,PROXY
 DOMAIN-SUFFIX,sydney.bing.com,PROXY
 DOMAIN-SUFFIX,syntx.ai,PROXY
 DOMAIN-SUFFIX,tabbit.ai,PROXY
@@ -286,6 +292,8 @@ DOMAIN-SUFFIX,tripo3d.ai,PROXY
 DOMAIN-SUFFIX,turn.livekit.cloud,PROXY
 DOMAIN-SUFFIX,typesafe.ai,PROXY
 DOMAIN-SUFFIX,undetectable.ai,PROXY
+DOMAIN-SUFFIX,v0.app,PROXY
+DOMAIN-SUFFIX,v0.dev,PROXY
 DOMAIN-SUFFIX,vibes.ai,PROXY
 DOMAIN-SUFFIX,windsurf.build,PROXY
 DOMAIN-SUFFIX,windsurf.com,PROXY
