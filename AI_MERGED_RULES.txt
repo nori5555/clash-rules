@@ -193,6 +193,7 @@ DOMAIN-SUFFIX,jules.google,PROXY
 DOMAIN-SUFFIX,jules.google.com,PROXY
 DOMAIN-SUFFIX,kimi.ai,PROXY
 DOMAIN-SUFFIX,kiro.dev,PROXY
+DOMAIN-SUFFIX,kling.ai,PROXY
 DOMAIN-SUFFIX,labs.google,PROXY
 DOMAIN-SUFFIX,labs.google.com,PROXY
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,PROXY
