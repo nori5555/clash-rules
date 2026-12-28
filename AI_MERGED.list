@@ -165,6 +165,7 @@ full:production-copilot-host-westus.webpubsub.azure.com
 full:production-openaicom-storage.azureedge.net
 full:robinfrontend-pa.googleapis.com
 full:servd-anthropic-website.b-cdn.net
+full:stitch.googleapis.com
 full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
 g.ai
@@ -285,6 +286,7 @@ sider.ai
 sora.com
 spicywriter.com
 static.cloudflareinsights.com
+stitch.google.com
 stitch.withgoogle.com
 stripe.com
 suno.ai
