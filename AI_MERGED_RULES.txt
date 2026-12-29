@@ -178,6 +178,7 @@ DOMAIN-SUFFIX,gemma.ai,PROXY
 DOMAIN-SUFFIX,generativeai.google,PROXY
 DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY
 DOMAIN-SUFFIX,githubcopilot.com,PROXY
+DOMAIN-SUFFIX,google.ai,PROXY
 DOMAIN-SUFFIX,grazie.ai,PROXY
 DOMAIN-SUFFIX,grazie.aws.intellij.net,PROXY
 DOMAIN-SUFFIX,grok.com,PROXY
